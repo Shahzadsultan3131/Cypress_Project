@@ -1,0 +1,13 @@
+{
+  "name": "cypress-minimal-setup",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress open",
+    "cy:run": "cypress run",
+    "install:ci": "npm ci"
+  },
+  "devDependencies": {
+    "cypress": "12.18.3"
+  }
+}
